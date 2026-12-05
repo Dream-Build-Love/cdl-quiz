@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b4d3e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b4d3e'/%3E%3C/svg%3E">
+  <title>CDL practice quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="sign">
+      <p class="eyebrow">Colorado Class A · General knowledge</p>
+      <h1>Driving Safely practice</h1>
+      <div class="progress" id="progress">
+        <p id="progress-label">Question 1 of 20</p>
+        <div class="track" aria-hidden="true">
+          <div id="progress-fill" class="fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main id="quiz">
+      <h2 id="question"></h2>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback" hidden>
+        <p id="result" class="result" role="status"></p>
+        <p id="explanation"></p>
+        <p id="section" class="section"></p>
+      </div>
+      <button id="next" class="next" type="button" hidden>Next</button>
+    </main>
+
+    <section id="score" class="score" hidden>
+      <p class="eyebrow">Practice complete</p>
+      <p id="score-correct" class="score-number">0</p>
+      <p id="score-line" class="score-line">out of 20</p>
+      <p id="score-message" class="score-message"></p>
+      <p id="best-score" class="best"></p>
+      <button id="restart" class="next" type="button">Restart</button>
+      <p class="fine-print">Study aid only. It is not the official Colorado CDL manual and not the real test.</p>
+    </section>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

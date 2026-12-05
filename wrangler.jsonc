@@ -1,0 +1,9 @@
+{
+  // Static site only. There is no Worker script.
+  // https://developers.cloudflare.com/workers/static-assets/
+  "name": "cdl-quiz",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": "./site"
+  }
+}
