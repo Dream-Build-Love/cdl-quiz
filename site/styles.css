@@ -1,0 +1,268 @@
+/* Mobile-first layout. The column stays narrow on a desktop too,
+   so the buttons stay easy to read. */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: #efe6d6;
+  color: #1c2430;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+button {
+  font: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wrap {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 0.75rem 0.9rem calc(0.9rem + env(safe-area-inset-bottom));
+}
+
+.sign {
+  background: #1b4d3e;
+  color: #f7f3ea;
+  border-radius: 16px;
+  padding: 0.85rem 0.95rem 0.75rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0.15rem 0 0;
+  font-size: 1.55rem;
+  line-height: 1.15;
+}
+
+.progress {
+  margin-top: 0.85rem;
+}
+
+.progress p {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.track {
+  height: 0.55rem;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0;
+  background: #f2c14e;
+  border-radius: 999px;
+}
+
+h2 {
+  margin: 0.85rem 0 0.7rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.15rem;
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  color: #1c2430;
+  background: #fffdf8;
+  border: 2px solid #d9d0c3;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.choice:focus-visible,
+.next:focus-visible {
+  outline: 3px solid #0b6bcb;
+  outline-offset: 2px;
+}
+
+.choice:active:not(:disabled) {
+  background: #f3eee4;
+}
+
+.letter {
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  margin-top: 0.05rem;
+  border-radius: 999px;
+  background: #efe6d6;
+  font-weight: 800;
+  line-height: 2rem;
+  text-align: center;
+}
+
+.choice-text {
+  padding-top: 0.15rem;
+}
+
+.choice.correct {
+  background: #e5f6ec;
+  border-color: #1f7a4d;
+}
+
+.choice.correct .letter {
+  background: #1f7a4d;
+  color: #fff;
+}
+
+.choice.wrong {
+  background: #fdeceb;
+  border-color: #a33b32;
+}
+
+.choice.wrong .letter {
+  background: #a33b32;
+  color: #fff;
+}
+
+.choice.dim {
+  opacity: 0.55;
+}
+
+.choice:disabled {
+  cursor: default;
+  opacity: 1;
+  color: #1c2430;
+}
+
+.choice.dim:disabled {
+  opacity: 0.55;
+}
+
+.feedback {
+  margin-top: 0.7rem;
+  padding: 0.75rem 0.9rem;
+  background: #fffdf8;
+  border-radius: 14px;
+  border: 2px solid #d9d0c3;
+}
+
+.feedback p {
+  margin: 0;
+}
+
+.result {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.result.good {
+  color: #146c43;
+}
+
+.result.bad {
+  color: #9d2c2c;
+}
+
+#explanation {
+  margin-top: 0.45rem;
+}
+
+.section {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #3d4a44;
+}
+
+.next {
+  display: block;
+  width: 100%;
+  min-height: 3.25rem;
+  margin-top: 0.7rem;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: #1b4d3e;
+  border: 0;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.next:active {
+  background: #143d32;
+}
+
+.score {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1rem 1.1rem;
+  background: #fffdf8;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.score .eyebrow {
+  color: #1b4d3e;
+}
+
+.score-number {
+  margin: 0.35rem 0 0;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 0.95;
+  color: #1b4d3e;
+}
+
+.score-line {
+  margin: 0.15rem 0 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.score-message,
+.best {
+  margin: 0.85rem 0 0;
+  text-align: left;
+}
+
+.fine-print {
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+  color: #3d4a44;
+  text-align: left;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
